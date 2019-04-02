@@ -2,4 +2,4 @@
 * [home](./)
 * [ERC165](./erc165)
 * [ERC721](./erc721)
-* [ERC725](./erc725)
+* [ERC7XX](./erc7XX)

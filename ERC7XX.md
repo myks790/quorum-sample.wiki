@@ -11,8 +11,12 @@
 ## ERC734 : Key Manager
 블록 체인 프록시 계정의 키 관리 계약.
 
+## ERC735 : Claim Holder
+클레임 추가, 제거 및 보유에 대한 표준 기능을 설명합니다. 
+클레임은 제 3자 (발행자)로부터 증명할 수 있거나 스스로 증명할 수 있습니다.
+
 ---
-## 용어 정리
+## 용어 정리 [(참고)](https://w3c.github.io/vc-use-cases/#terminology)
 * Claim <br/>
     A statement made by an entity about an identity profile. <br/>
 * entity <br/>
@@ -39,4 +43,5 @@ erc725v1 => erc734 <br/>
 * [EIP725v1](https://github.com/ethereum/EIPs/blob/ede8c26a77eb1ac8fa2d01d8743a8cf259d8d45b/EIPS/eip-725.md) 참고
 * [EIP725v2](https://github.com/ethereum/EIPs/blob/d970b2385eb1bf668c486c39eafcee2829808e02/EIPS/eip-725.md) 참고
 * [EIP734](https://github.com/ethereum/EIPs/issues/734) 참고
+* [EIP735](https://github.com/ethereum/EIPs/issues/735) 참고
 
